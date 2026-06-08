@@ -1,0 +1,24 @@
+{
+    "name": "lmprati/yii2-ckeditor5",
+    "description": "CKEditor 5 widget for Yii2",
+    "type": "yii2-extension",
+    "license": "BSD-3-Clause",
+    "authors": [
+        {
+            "name": "L. Mark Prati",
+            "email": "lmprati@gmail.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4.0",
+        "yiisoft/yii2": "~2.0.0",
+        "yiisoft/yii2-bootstrap5": "~2.0.0",
+        "kartik-v/yii2-krajee-base": "~3.0.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "lmprati\\yii2_ckeditor5\\": "src"
+        }
+    },
+    "minimum-stability": "dev"
+}
